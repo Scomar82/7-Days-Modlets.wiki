@@ -1,1 +1,1 @@
-![HUD](https://github.com/Scomar82/Media/blob/master/kompass.jpg)
+![HUD](https://github.com/Scomar82/Media/blob/master/20211210135133_1.jpg)
